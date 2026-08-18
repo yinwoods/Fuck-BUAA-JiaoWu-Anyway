@@ -1,9 +1,11 @@
+
+
 # Fuck-BUAA-JiaoWu-Anyway
 基于北航辣鸡教务系统定制的各种脚本
 
 #### 要解决的依赖：
 
-- python 包有： pymysql flask requests bs4
+- python 包有： pymysql flask requests bs4 flask_wtf wtforms flask_debugtoolbar
 
 - 软件有： mysql, tesseract-ocr，其中tesseract-ocr[安装教程](http://miphol.com/muse/2013/05/install-tesseract-ocr-on-ubunt.html)
 
